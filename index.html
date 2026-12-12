@@ -1,0 +1,176 @@
+<!doctype html><html lang="si"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>මුල් පිටුව · හෙළ යක්කු</title><meta name="description" content="හෙළ උරුමය, බෞද්ධ දර්ශනය සහ අපේ සංස්කෘතිය ගවේෂණය කරන්න."><link rel="icon" href="./a/t2.webp"><style>@font-face{font-family:hela;src:url(./a/NotoSerifSinhala-Bold.ttf);font-weight:bold;font-display:swap}
+@font-face{font-family:body;src:url(./a/NotoSansSinhala-Regular.ttf);font-display:swap}
+*{box-sizing:border-box}
+:root{--gold:#efc179;--line:#875627;--dark:#0a0706;--serif:hela,serif;background:var(--dark);color:#f7e9d4;font:100%/2 body,sans-serif;scroll-behavior:smooth}
+body,h1,h2,h3,p{margin:0}
+body{background:radial-gradient(ellipse at top,#29130d,transparent 70%)}
+img{display:block;width:100%;object-fit:cover}
+a,button,summary{cursor:pointer;color:inherit;text-decoration:none;transition:.3s}
+button{font:inherit;background:transparent;border:1px solid var(--line);padding:.5em 1em}
+:focus-visible{outline:3px solid #ffda7a;outline-offset:3px}
+.skip{position:absolute;z-index:10;top:-100px;background:black;padding:12px}.skip:focus{top:0}
+h1,h2,h3,summary,header>a{font-family:var(--serif);color:var(--gold);font-weight:bold;line-height:1.55}
+h2{font-size:clamp(1.4rem,2.1vw,2.2rem);margin:.5em 0}
+small,.note,.cite{display:block;font-size:.89rem;color:#ceb899}
+p{max-width:45em}
+.hero{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;min-height:46vw;padding:3vw 0 4vw 6%;background:#090606}
+picture,.mist,.embers,.hero:after{position:absolute;inset:0;z-index:-1;pointer-events:none}
+picture img{height:100%;object-position:50% top}
+.hero:after{content:"";background:linear-gradient(transparent 82%,var(--dark))}
+.copy{text-align:center;width:39%;text-shadow:0 2px 6px black}
+.copy h1{font-size:6.25vw;line-height:1.48;background:linear-gradient(#bf7629 12%,#fff1b7 35%,#d58a36 57%,#ffda84 75%,#a55c26);color:transparent;background-clip:text;filter:drop-shadow(0 3px 0 #6f310b) drop-shadow(0 4px 5px black);text-shadow:none;-webkit-text-stroke:.055vw #f6c97c}
+.copy [lang],.orn{display:flex;align-items:center;justify-content:center;gap:.7em;color:var(--gold)}
+.copy [lang]{font:1.65vw Georgia,serif;letter-spacing:.42em;color:#ffda94}
+.copy [lang]:before,.copy [lang]:after,.orn:before,.orn:after{content:"";width:15%;height:1px;background:linear-gradient(90deg,transparent,#df9b43)}
+.copy [lang]:after,.orn:after{transform:rotate(180deg)}
+.orn{margin:.48rem auto;max-width:32rem}.orn svg{width:2.25rem}
+.copy p{font-size:clamp(1rem,1.24vw,1.7rem);width:79%;margin:0 auto 1.55vw;text-wrap:balance;line-height:1.8}
+.cta{position:relative;display:inline-block;font:bold clamp(.9rem,1.08vw,1.45rem)/1.7 var(--serif);background:linear-gradient(90deg,#390402,#840d08,#410502);border:3px double #ffc261;border-radius:8px;padding:.7em 1.8em;box-shadow:0 0 20px #eb761c55,inset 0 0 13px #1a0000;color:#fff1c2}
+.cta:before,.cta:after{content:"✥";position:absolute;top:50%;transform:translate(-50%,-50%);left:0;color:#ffcf7a;font:1.5em Georgia}.cta:after{left:100%}
+.cta:hover{box-shadow:0 0 24px #eb761ca6;transform:translateY(-3px)}
+#gates{display:grid;grid-template-columns:repeat(6,1fr);gap:1vw;margin:-1.6vw 3.2vw 0;position:relative}
+#gates a,.tile{isolation:isolate;position:relative;overflow:hidden;border:1px solid #ac763b;border-radius:10px;box-shadow:0 6px 20px #0009;padding:0;display:flex;align-items:end;justify-content:center;aspect-ratio:1.52}
+#gates a:after,.tile:after{content:"";position:absolute;inset:4px;border:1px solid #dda65269;border-radius:6px;pointer-events:none}
+#gates img,.tile img{position:absolute;inset:0;height:100%;z-index:-1;transition:.6s;object-position:50% 35%}
+#gates span,.tile span{font:bold clamp(.93rem,1.1vw,1.45rem)/1.6 var(--serif);width:100%;text-align:center;padding:24% 3px 8%;background:linear-gradient(transparent,#0a0504e8 56%,#090300);color:#ffe0a6;text-shadow:0 2px 3px black}
+#gates a:hover img,.tile:hover img{transform:scale(1.08)}
+#gates a:hover,.tile:hover{border-color:#ffe6a1;box-shadow:0 0 18px #d571254d}
+.wrap{width:min(89%,1120px);margin:0 auto 5rem}
+.center{text-align:center;margin-top:5rem}.center>p{margin:auto}
+.feature,.craft,.masks,.grid,.gallery{display:grid;gap:clamp(24px,4vw,68px);grid-template-columns:1fr 1fr;margin:3rem 0}
+.grid,.gallery{grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.feature{text-align:left;grid-template-columns:2fr 3fr;align-items:center}
+.feature img,.grid img,.craft img{border-radius:6px;border:1px solid var(--line);aspect-ratio:1.25}
+.grid h3,.masks p{margin-top:1rem}
+header,footer{padding:1rem 6%;background:#090604;border-bottom:1px solid #835327}
+header{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:2}
+header>a{font-size:1.32rem}
+header details{position:relative;border:none;padding:0}
+header nav{position:absolute;right:0;top:100%;width:17rem;padding:1rem 2rem;background:#120c07;border:1px solid var(--line)}
+header nav a{display:block;padding:.4rem 0}
+footer{text-align:center;border-top:1px solid var(--line);padding-block:3rem}
+footer nav,.filters,.controls{display:flex;justify-content:center;align-items:center;gap:1rem;flex-wrap:wrap;margin:1.4rem auto}
+footer nav{gap:1.6rem;font-size:.95rem}
+nav a:hover,.cite:hover,.related:hover,summary:hover{color:#ffdc8a}
+.banner{display:flex;position:relative;align-items:center;isolation:isolate;min-height:clamp(330px,34vw,570px);background:#100907}
+.banner img{position:absolute;right:0;height:100%;width:56%;z-index:-1;mask-image:linear-gradient(90deg,transparent,black 40%);object-position:center 37%}
+.banner>div{text-align:center;width:50%;padding:2rem 4%}
+.banner h1{font-size:clamp(2rem,3.5vw,4rem)}
+.banner p{margin:1rem auto;text-wrap:balance}
+.p2 .banner img{object-fit:contain;background:#100907;mask-image:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent)}
+.p3,.p3 .banner{background:#f5e8cf;color:#392515}
+.p3 main :is(h2,a,.note,.orn),.p3 .banner :is(h1,.orn){color:#79420c}
+.p3 header,.p3 footer{color:#fff1de}
+.reading,.timeline,.wrap>article{max-width:47rem;margin:auto}
+.reading article{border-bottom:1px solid #a169373d;padding:1.6rem 0;font-size:1.1rem;line-height:2.2}
+.note{text-align:center;margin:2rem auto}
+.cite{margin-top:1em;text-decoration:underline;text-underline-offset:4px}
+details{padding:1.4rem 0;border-bottom:1px solid #87562777}
+summary{list-style:none;font-size:1.2rem;position:relative;padding-right:2rem}
+summary:after{position:absolute;content:"+";right:0;top:0}
+details[open]>summary:after{content:"−"}
+details p{padding-top:1rem}
+.timeline details{padding-left:2rem;border-left:1px solid var(--line)}
+.timeline summary:before{content:"";position:absolute;background:var(--gold);left:-2.36rem;top:.35rem;width:.65rem;height:.65rem;transform:rotate(45deg)}
+.related{display:block;text-align:center;color:var(--gold);margin-top:3rem}
+.p4 .feature:nth-of-type(even){grid-template-columns:3fr 2fr}
+.p4 .feature:nth-of-type(even) img{order:2}
+.p4 .feature img{aspect-ratio:1}
+.filters{gap:.65rem;font-size:.93rem}
+button[aria-pressed=true],button:hover{background:#6c160c;border-color:var(--gold)}
+.tile{width:100%;aspect-ratio:1}.masks .tile{aspect-ratio:1.05}
+.tile[hidden]{display:none}
+dialog{background:#0e0a08;color:#fff1de;max-width:100%;max-height:100%;width:100%;height:100%;text-align:center;border:none;margin:0;padding:3.6rem 1rem 1rem}
+dialog form{position:absolute;right:1rem;top:.5rem}dialog form button{font:2rem/1 serif;padding:4px 12px}
+dialog img{object-fit:contain;height:55vh}
+dialog h2{font-size:1.4rem}
+body:has(dialog[open]){overflow:hidden}
+@media(max-width:1100px){#gates{grid-template-columns:repeat(3,1fr);gap:14px}#gates a{aspect-ratio:1.85}#gates span{font-size:1.05rem}.copy{width:42%}.hero{padding-left:3%}.copy p{width:95%}}
+@media(max-width:700px){
+.hero{display:block;padding:0 0 2.8rem;background:#0a0706}
+picture{position:relative;display:block;mask-image:linear-gradient(black 70%,transparent)}
+picture img{height:auto;aspect-ratio:1.206}
+.copy{width:100%;margin-top:-10vw;position:relative}
+.copy h1{font-size:13vw}.copy [lang]{font-size:4vw}.copy p{max-width:21em;margin:0 auto 1.2rem;padding:0 .6rem}
+#gates,.gallery{grid-template-columns:1fr 1fr;gap:12px;margin:0 4%}
+#gates a{aspect-ratio:1.14}#gates span,.tile span{font-size:.86rem;padding-bottom:10%}
+.grid,.feature,.craft,.masks,.p4 .feature:nth-of-type(even){grid-template-columns:1fr}
+.p4 .feature:nth-of-type(even) img{order:0}
+.banner{display:block}.banner img{position:relative;width:100%;height:76vw;mask-image:linear-gradient(black 65%,transparent)}
+.banner>div{width:100%;padding:0 5% 1.2rem;margin-top:-1rem}
+footer nav{gap:1rem}.gallery{margin:0}.controls{gap:.55rem}.filters button{padding:.4em .62em}
+}
+.mist{background:radial-gradient(ellipse at 43% 64%,#ffcda424,transparent 33%);animation:drift 8s ease-in-out infinite alternate}
+.embers i{position:absolute;background:#ffd070;width:3px;height:3px;box-shadow:0 0 6px 2px #ff6100;border-radius:50%;animation:rise 6s linear infinite}
+.paused *{animation-play-state:paused!important}
+.intro picture{animation:light 3s ease-out}
+.intro .copy{animation:appear 2s ease-out}
+@keyframes light{from{filter:brightness(.53)}}
+@keyframes appear{from{opacity:.35;transform:translateY(12px)}}
+@keyframes rise{0%,100%{opacity:0}40%{opacity:1}100%{transform:translate(45px,-22vw)}}
+@keyframes drift{to{transform:translateX(12%)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+#gates img{object-position:center 16%}
+#gates a:nth-child(2) img{object-position:center 60%}
+#gates span{padding-top:13%;background:linear-gradient(transparent,#0a0504df 50%,#0b0403)}
+@media(min-width:701px) and (max-width:900px){.copy p{font-size:.95rem}.copy .orn{margin:0}.hero{min-height:49vw}.copy h1{font-size:6vw}}
+.p4 .banner img,.p5 .banner img,.p1 .banner img,.p3 .banner img{object-position:50% 8%}
+@media(min-width:701px){.p2 .banner img{width:48%;object-fit:contain}.p4 .banner img{object-position:50% 0%}}
+@media(max-width:700px){.p2 .banner img{height:92vw}}
+</style><body class="p0"><a class="skip" href="#gates">අන්තර්ගතයට යන්න</a>
+
+<main id="content" class=""><section class="hero"><picture><source media="(max-width:700px)" srcset="a/mobile.webp"><img fetchpriority="high" src="a/hero.webp" alt="සිංහ ධජය අසල කඩුව ඔසවන කල්පිත මුරකරු සහ සඳ එළියේ දිදුලන චෛත්‍යය"></picture><div class="mist"></div><div class="embers" aria-hidden="true"></div>
+<div class="copy"><h1>හෙළ යක්කු</h1><div lang="en">HELA YAKKU</div><div class="orn"><svg aria-hidden="true" viewBox="0 0 80 40" width="43" fill="currentColor"><path d="M40 2Q25 21 40 34Q55 21 40 2M18 10Q19 30 36 34Q28 29 29 17ZM62 10Q61 30 44 34Q52 29 51 17ZM3 21Q11 36 29 35L17 26ZM77 21Q69 36 51 35L63 26Z"/></svg></div><p>හෙළ උරුමය, බෞද්ධ දර්ශනය සහ අපේ සංස්කෘතිය ගවේෂණය කරන්න.</p><a class="cta" href="#gates">උරුමය ගවේෂණය කරන්න</a></div></section>
+<nav id="gates" tabindex="-1" aria-label="උරුමය ගවේෂණය කරන්න"><a href="./history/index.html"><img src="./a/t1.webp" alt="මීදුම අතරින් නැඟෙන සීගිරි පර්වතය සහ ජල උයන" loading="lazy"><span>හෙළ ඉතිහාසය</span></a><a href="./yaksha-heritage/index.html"><img src="./a/t2.webp" alt="පෙණ ගොබ රැසකින් වට වූ රතු පැහැති වෙස් මුහුණ" loading="lazy"><span>හෙළ යක්ෂ උරුමය</span></a><a href="./buddhism/index.html"><img src="./a/t3.webp" alt="නෙළුම් පොකුණකට ඔබ්බෙන් සුදු දාගැබක්" loading="lazy"><span>බෞද්ධ දර්ශනය</span></a><a href="./warriors/index.html"><img src="./a/t4.webp" alt="රන් ඔටුන්නක් හා රතු උතුරු සළුවක් පැළඳි රජු" loading="lazy"><span>හෙළ රණශූරයන්</span></a><a href="./culture/index.html"><img src="./a/t5.webp" alt="පහන් එළියේ දෑත් විහිදා රඟන උඩරට නැට්ටුවෙක්" loading="lazy"><span>හෙළ සංස්කෘතිය</span></a><a href="./gallery/index.html"><img src="./a/t6.webp" alt="ගල් ආරුක්කුවෙන් දිස්වන සඳ එළිය වැටුණු නිම්නය" loading="lazy"><span>දෘශ්‍ය ගැලරිය</span></a></nav>
+<div class="wrap center"><div class="orn"><svg aria-hidden="true" viewBox="0 0 80 40" width="43" fill="currentColor"><path d="M40 2Q25 21 40 34Q55 21 40 2M18 10Q19 30 36 34Q28 29 29 17ZM62 10Q61 30 44 34Q52 29 51 17ZM3 21Q11 36 29 35L17 26ZM77 21Q69 36 51 35L63 26Z"/></svg></div><h2>අපේ උරුමයේ කතා</h2><p>වැව් බැම්මක සැඟවුණු දැනුමත්, වෙස් මුහුණක ඇඳුණු ජනකතාවත්, විහාරයක රැඳුණු නිහඬ බවත් එක තැනකින් හමුවෙමු. හෙළ යක්කු වෙතින් පුරාවිද්‍යා සාක්ෂි, දහම් කරුණු සහ නිර්මාණාත්මක පරිකල්පන වෙන් කර හඳුනාගන්න.</p>
+<section class="feature"><img src="./a/12.webp" alt="කැටයම් කළ ගල් කුලුනු අසලින් දිස්වන වැව සහ වෙල් යාය" loading="lazy"><article><h2>වැවෙන් වැවට ගලා යන ජලය</h2><p>වියළි කලාපයේ එකම නිම්නයක කුඩා වැව් රැසක් එකිනෙකට සම්බන්ධ වන පද්ධතියට එල්ලංගාවක් කියනවා. ඉහළ වැවෙන් පිටවන ජලය පහළ බිම්වලට ගලා යනවා. මේ නිසා වැවක් තේරුම් ගන්න එහි බැම්ම පමණක් බැලීම ප්‍රමාණවත් නැහැ. අවට වනාන්තරය, ගම සහ කුඹුරුත් එකට බලන්න ඕනෑ.</p><a class="cite" href="https://www.fao.org/giahs/giahs-around-the-world/sri-lanka-cascaded-tank-village-system/en" target="_blank" rel="noopener noreferrer">මූලාශ්‍රය · වැව් එල්ලංගාව · එක්සත් ජාතීන්ගේ ආහාර හා කෘෂිකර්ම සංවිධානය</a></article></section><div class="grid"><a href="./yaksha-heritage/index.html#story"><img src="./a/t2.webp" alt="පෙණ ගොබ රැසකින් වට වූ රතු පැහැති වෙස් මුහුණ" loading="lazy"><h3>නාග රාක්ෂ වෙස් මුහුණ</h3></a><a href="./buddhism/index.html#story"><img src="./a/t3.webp" alt="නෙළුම් පොකුණකට ඔබ්බෙන් සුදු දාගැබක්" loading="lazy"><h3>පූජා නගර දෙකක කතාව</h3></a><a href="./culture/index.html#story"><img src="./a/t11.webp" alt="රතු සහ රන් පැහැ තීරු එකිනෙක අතරින් යවන ශිල්පියෙක්" loading="lazy"><h3>දුම්බර රටා කලාල</h3></a></div></div></main>
+<footer><div class="orn"><svg aria-hidden="true" viewBox="0 0 80 40" width="43" fill="currentColor"><path d="M40 2Q25 21 40 34Q55 21 40 2M18 10Q19 30 36 34Q28 29 29 17ZM62 10Q61 30 44 34Q52 29 51 17ZM3 21Q11 36 29 35L17 26ZM77 21Q69 36 51 35L63 26Z"/></svg></div><h2>හෙළ යක්කු</h2><nav><a href="./index.html">මුල් පිටුව</a><a href="./history/index.html">හෙළ ඉතිහාසය</a><a href="./yaksha-heritage/index.html">හෙළ යක්ෂ උරුමය</a><a href="./buddhism/index.html">බෞද්ධ දර්ශනය</a><a href="./warriors/index.html">හෙළ රණශූරයන්</a><a href="./culture/index.html">හෙළ සංස්කෘතිය</a><a href="./gallery/index.html">දෘශ්‍ය ගැලරිය</a></nav><small>සියලු ජන ප්‍රජාවන්ට ගරු කරමින් ශ්‍රී ලාංකේය උරුමය සුරකිමු.</small></footer><script>const $=s=>document.querySelector(s)
+if(location.protocol==='file:'){
+  for(const a of document.links)if(a.protocol==='file:'&&a.pathname.endsWith('/'))a.pathname+='index.html'
+}
+const hero=$('.hero')
+if(hero&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  try{if(!sessionStorage.seen){hero.classList.add('intro');sessionStorage.seen=1}}catch{}
+  for(const event of ['pointerdown','keydown','scroll'])window.addEventListener(event,()=>hero.classList.remove('intro'),{once:true})
+  for(let i=0;i<26;i++){
+    const dot=document.createElement('i')
+    dot.style.cssText='left:'+Math.random()*99+'%;bottom:'+Math.random()*27+'%;animation-delay:-'+Math.random()*6+'s'
+    $('.embers').append(dot)
+  }
+  let visible=true
+  const pause=()=>hero.classList.toggle('paused',document.hidden||!visible)
+  new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;pause()}).observe(hero)
+  document.addEventListener('visibilitychange',pause)
+}
+const menu=$('header details')
+if(menu){
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.open){menu.open=false;$('summary').focus()}})
+ document.addEventListener('click',e=>{if(!menu.contains(e.target))menu.open=false})
+}
+const dialog=$('dialog')
+if(dialog){
+ const tiles=[...document.querySelectorAll('.tile')]
+ const filters=[...document.querySelectorAll('.filters button')]
+ for(const f of filters)f.onclick=()=>{
+   for(const b of filters)b.setAttribute('aria-pressed',b===f)
+   for(const t of tiles)t.hidden=f!==filters[0]&&f.textContent!==t.dataset.group
+ }
+ let list,index
+ function show(delta){
+   index=(index+delta+list.length)%list.length
+   const t=list[index],img=t.querySelector('img')
+   $('#large').src=img.src.replace('/t'+t.dataset.id+'.webp','/'+t.dataset.id+'.webp')
+   $('#large').alt=img.alt
+   $('#caption').textContent=t.textContent
+   $('#desc').textContent=img.alt
+   $('output').textContent=(index+1)+' / '+list.length
+   $('#prev').hidden=$('#next').hidden=list.length<2
+ }
+ for(const t of tiles)t.onclick=()=>{
+   list=tiles.filter(x=>!x.hidden);index=list.indexOf(t);show(0);dialog.showModal()
+ }
+ $('#prev').onclick=()=>show(-1)
+ $('#next').onclick=()=>show(1)
+ dialog.onkeydown=e=>{if(e.key==='ArrowLeft')show(-1);if(e.key==='ArrowRight')show(1)}
+}
+</script></body></html>
